@@ -150,7 +150,7 @@ summarizer/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/MistixM/summarizer.git
+   git clone https://github.com/MistixM/Summarizer.git
    cd summarizer
    ```
 
